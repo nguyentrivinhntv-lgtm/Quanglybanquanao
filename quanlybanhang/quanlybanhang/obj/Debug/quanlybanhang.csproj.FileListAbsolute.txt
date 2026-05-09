@@ -1,0 +1,145 @@
+D:\doancoso1\quanlybanhang\quanlybanhang\bin\Debug\quanlybanhang.exe.config
+D:\doancoso1\quanlybanhang\quanlybanhang\bin\Debug\quanlybanhang.exe
+D:\doancoso1\quanlybanhang\quanlybanhang\bin\Debug\quanlybanhang.pdb
+D:\doancoso1\quanlybanhang\quanlybanhang\obj\Debug\quanlybanhang.csproj.AssemblyReference.cache
+D:\doancoso1\quanlybanhang\quanlybanhang\obj\Debug\quanlybanhang.Form1.resources
+D:\doancoso1\quanlybanhang\quanlybanhang\obj\Debug\quanlybanhang.Properties.Resources.resources
+D:\doancoso1\quanlybanhang\quanlybanhang\obj\Debug\quanlybanhang.csproj.GenerateResource.cache
+D:\doancoso1\quanlybanhang\quanlybanhang\obj\Debug\quanlybanhang.csproj.CoreCompileInputs.cache
+D:\doancoso1\quanlybanhang\quanlybanhang\obj\Debug\quanlybanhang.exe
+D:\doancoso1\quanlybanhang\quanlybanhang\obj\Debug\quanlybanhang.pdb
+D:\doancoso1\quanlybanhang\quanlybanhang\obj\Debug\quanlybanhang.FormMain.resources
+D:\doancoso1\quanlybanhang\quanlybanhang\obj\Debug\quanlybanhang.uc_banhang.resources
+D:\doancoso1\quanlybanhang\quanlybanhang\obj\Debug\quanlybanhang.uc_khachhang.resources
+D:\doancoso1\quanlybanhang\quanlybanhang\obj\Debug\quanlybanhang.FormThemKhachHang.resources
+D:\doancoso1\quanlybanhang\quanlybanhang\obj\Debug\quanlybanhang.Formxacnhanhuyhd.resources
+D:\doancoso1\quanlybanhang\quanlybanhang\obj\Debug\quanlybanhang.Danhsachcho.resources
+D:\doancoso1\quanlybanhang\quanlybanhang\bin\Debug\BouncyCastle.Cryptography.dll
+D:\doancoso1\quanlybanhang\quanlybanhang\bin\Debug\itextsharp.dll
+D:\doancoso1\quanlybanhang\quanlybanhang\bin\Debug\BouncyCastle.Cryptography.xml
+D:\doancoso1\quanlybanhang\quanlybanhang\bin\Debug\itextsharp.xml
+D:\doancoso1\quanlybanhang\quanlybanhang\obj\Debug\quanlybanhang.thanhtoan.resources
+D:\doancoso1\quanlybanhang\quanlybanhang\obj\Debug\quanlyba.AD8A0C66.Up2Date
+D:\doancoso1\quanlybanhang\quanlybanhang\bin\Debug\ClosedXML.dll
+D:\doancoso1\quanlybanhang\quanlybanhang\bin\Debug\ClosedXML.Parser.dll
+D:\doancoso1\quanlybanhang\quanlybanhang\bin\Debug\DocumentFormat.OpenXml.dll
+D:\doancoso1\quanlybanhang\quanlybanhang\bin\Debug\DocumentFormat.OpenXml.Framework.dll
+D:\doancoso1\quanlybanhang\quanlybanhang\bin\Debug\ExcelNumberFormat.dll
+D:\doancoso1\quanlybanhang\quanlybanhang\bin\Debug\Microsoft.Bcl.HashCode.dll
+D:\doancoso1\quanlybanhang\quanlybanhang\bin\Debug\RBush.dll
+D:\doancoso1\quanlybanhang\quanlybanhang\bin\Debug\SixLabors.Fonts.dll
+D:\doancoso1\quanlybanhang\quanlybanhang\bin\Debug\System.Buffers.dll
+D:\doancoso1\quanlybanhang\quanlybanhang\bin\Debug\System.Memory.dll
+D:\doancoso1\quanlybanhang\quanlybanhang\bin\Debug\System.Numerics.Vectors.dll
+D:\doancoso1\quanlybanhang\quanlybanhang\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\doancoso1\quanlybanhang\quanlybanhang\bin\Debug\ClosedXML.pdb
+D:\doancoso1\quanlybanhang\quanlybanhang\bin\Debug\ClosedXML.xml
+D:\doancoso1\quanlybanhang\quanlybanhang\bin\Debug\ClosedXML.Parser.xml
+D:\doancoso1\quanlybanhang\quanlybanhang\bin\Debug\DocumentFormat.OpenXml.xml
+D:\doancoso1\quanlybanhang\quanlybanhang\bin\Debug\DocumentFormat.OpenXml.Framework.xml
+D:\doancoso1\quanlybanhang\quanlybanhang\bin\Debug\ExcelNumberFormat.xml
+D:\doancoso1\quanlybanhang\quanlybanhang\bin\Debug\Microsoft.Bcl.HashCode.xml
+D:\doancoso1\quanlybanhang\quanlybanhang\bin\Debug\RBush.xml
+D:\doancoso1\quanlybanhang\quanlybanhang\bin\Debug\SixLabors.Fonts.xml
+D:\doancoso1\quanlybanhang\quanlybanhang\bin\Debug\System.Buffers.xml
+D:\doancoso1\quanlybanhang\quanlybanhang\bin\Debug\System.Memory.xml
+D:\doancoso1\quanlybanhang\quanlybanhang\bin\Debug\System.Numerics.Vectors.xml
+D:\doancoso1\quanlybanhang\quanlybanhang\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\doancoso1\quanlybanhang\quanlybanhang\obj\Debug\quanlybanhang.uc_nhanvien.resources
+D:\doancoso1\quanlybanhang\quanlybanhang\obj\Debug\quanlybanhang.uc_nhanvien_item.resources
+D:\doancoso1\quanlybanhang\quanlybanhang\bin\Debug\dje\quanlybanhang.resources.dll
+D:\doancoso1\quanlybanhang\quanlybanhang\obj\Debug\quanlybanhang.uc_nhanvien_item.dje.resources
+D:\doancoso1\quanlybanhang\quanlybanhang\obj\Debug\dje\quanlybanhang.resources.dll
+D:\doancoso1\quanlybanhang\quanlybanhang\obj\Debug\quanlybanhang.FormThemNhanVien.resources
+D:\doancoso1\quanlybanhang\quanlybanhang\obj\Debug\quanlybanhang.FormSuaNhanVien.resources
+D:\doancoso1\quanlybanhang\quanlybanhang\obj\Debug\quanlybanhang.uc_sampham.resources
+D:\doancoso1\quanlybanhang\quanlybanhang\obj\Debug\quanlybanhang.uc_sanpham_item.resources
+D:\doancoso1\quanlybanhang\quanlybanhang\obj\Debug\quanlybanhang.formthemsanphan.resources
+D:\doancoso1\quanlybanhang\quanlybanhang\obj\Debug\quanlybanhang.FromSuaSanPham.resources
+D:\doancoso1\quanlybanhang\quanlybanhang\obj\Debug\quanlybanhang.uckichthuocaosua.resources
+D:\doancoso1\quanlybanhang\quanlybanhang\obj\Debug\quanlybanhang.uckichthuocquansua.resources
+D:\doancoso1\quanlybanhang\quanlybanhang\obj\Debug\quanlybanhang.froxemsanpham.resources
+D:\doancoso1\quanlybanhang\quanlybanhang\obj\Debug\quanlybanhang.fromnhacc.resources
+D:\doancoso1\quanlybanhang\quanlybanhang\obj\Debug\quanlybanhang.uc_canhan.resources
+D:\doancoso1\quanlybanhang\quanlybanhang\obj\Debug\quanlybanhang.FormDoiMatKhau.resources
+D:\doancoso1\quanlybanhang\quanlybanhang\obj\Debug\quanlybanhang.caidat.resources
+D:\doancoso1\quanlybanhang\quanlybanhang\bin\Debug\vi\quanlybanhang.resources.dll
+D:\doancoso1\quanlybanhang\quanlybanhang\obj\Debug\quanlybanhang.Resources.vi.resources
+D:\doancoso1\quanlybanhang\quanlybanhang\obj\Debug\vi\quanlybanhang.resources.dll
+D:\doanmoi\quanlybanhang\quanlybanhang\bin\Debug\BouncyCastle.Cryptography.dll
+D:\doanmoi\quanlybanhang\quanlybanhang\bin\Debug\ClosedXML.dll
+D:\doanmoi\quanlybanhang\quanlybanhang\bin\Debug\ClosedXML.Parser.dll
+D:\doanmoi\quanlybanhang\quanlybanhang\bin\Debug\DocumentFormat.OpenXml.dll
+D:\doanmoi\quanlybanhang\quanlybanhang\bin\Debug\DocumentFormat.OpenXml.Framework.dll
+D:\doanmoi\quanlybanhang\quanlybanhang\bin\Debug\ExcelNumberFormat.dll
+D:\doanmoi\quanlybanhang\quanlybanhang\bin\Debug\itextsharp.dll
+D:\doanmoi\quanlybanhang\quanlybanhang\bin\Debug\Microsoft.Bcl.HashCode.dll
+D:\doanmoi\quanlybanhang\quanlybanhang\bin\Debug\RBush.dll
+D:\doanmoi\quanlybanhang\quanlybanhang\bin\Debug\SixLabors.Fonts.dll
+D:\doanmoi\quanlybanhang\quanlybanhang\bin\Debug\System.Buffers.dll
+D:\doanmoi\quanlybanhang\quanlybanhang\bin\Debug\System.Memory.dll
+D:\doanmoi\quanlybanhang\quanlybanhang\bin\Debug\System.Numerics.Vectors.dll
+D:\doanmoi\quanlybanhang\quanlybanhang\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\doanmoi\quanlybanhang\quanlybanhang\bin\Debug\BouncyCastle.Cryptography.xml
+D:\doanmoi\quanlybanhang\quanlybanhang\bin\Debug\ClosedXML.pdb
+D:\doanmoi\quanlybanhang\quanlybanhang\bin\Debug\ClosedXML.xml
+D:\doanmoi\quanlybanhang\quanlybanhang\bin\Debug\ClosedXML.Parser.xml
+D:\doanmoi\quanlybanhang\quanlybanhang\bin\Debug\DocumentFormat.OpenXml.xml
+D:\doanmoi\quanlybanhang\quanlybanhang\bin\Debug\DocumentFormat.OpenXml.Framework.xml
+D:\doanmoi\quanlybanhang\quanlybanhang\bin\Debug\ExcelNumberFormat.xml
+D:\doanmoi\quanlybanhang\quanlybanhang\bin\Debug\itextsharp.xml
+D:\doanmoi\quanlybanhang\quanlybanhang\bin\Debug\Microsoft.Bcl.HashCode.xml
+D:\doanmoi\quanlybanhang\quanlybanhang\bin\Debug\RBush.xml
+D:\doanmoi\quanlybanhang\quanlybanhang\bin\Debug\SixLabors.Fonts.xml
+D:\doanmoi\quanlybanhang\quanlybanhang\bin\Debug\System.Buffers.xml
+D:\doanmoi\quanlybanhang\quanlybanhang\bin\Debug\System.Memory.xml
+D:\doanmoi\quanlybanhang\quanlybanhang\bin\Debug\System.Numerics.Vectors.xml
+D:\doanmoi\quanlybanhang\quanlybanhang\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\doanmoi\quanlybanhang\quanlybanhang\obj\Debug\quanlybanhang.csproj.AssemblyReference.cache
+D:\doanmoi\quanlybanhang\quanlybanhang\obj\Debug\quanlybanhang.Danhsachcho.resources
+D:\doanmoi\quanlybanhang\quanlybanhang\obj\Debug\quanlybanhang.Form1.resources
+D:\doanmoi\quanlybanhang\quanlybanhang\obj\Debug\quanlybanhang.FormDoiMatKhau.resources
+D:\doanmoi\quanlybanhang\quanlybanhang\obj\Debug\quanlybanhang.FormMain.resources
+D:\doanmoi\quanlybanhang\quanlybanhang\obj\Debug\quanlybanhang.FormSuaNhanVien.resources
+D:\doanmoi\quanlybanhang\quanlybanhang\obj\Debug\quanlybanhang.FormThemKhachHang.resources
+D:\doanmoi\quanlybanhang\quanlybanhang\obj\Debug\quanlybanhang.FormThemNhanVien.resources
+D:\doanmoi\quanlybanhang\quanlybanhang\obj\Debug\quanlybanhang.formthemsanphan.resources
+D:\doanmoi\quanlybanhang\quanlybanhang\obj\Debug\quanlybanhang.Formxacnhanhuyhd.resources
+D:\doanmoi\quanlybanhang\quanlybanhang\obj\Debug\quanlybanhang.fromnhacc.resources
+D:\doanmoi\quanlybanhang\quanlybanhang\obj\Debug\quanlybanhang.FromSuaSanPham.resources
+D:\doanmoi\quanlybanhang\quanlybanhang\obj\Debug\quanlybanhang.froxemsanpham.resources
+D:\doanmoi\quanlybanhang\quanlybanhang\obj\Debug\quanlybanhang.Properties.Resources.resources
+D:\doanmoi\quanlybanhang\quanlybanhang\obj\Debug\quanlybanhang.thanhtoan.resources
+D:\doanmoi\quanlybanhang\quanlybanhang\obj\Debug\quanlybanhang.uckichthuocaosua.resources
+D:\doanmoi\quanlybanhang\quanlybanhang\obj\Debug\quanlybanhang.uckichthuocquansua.resources
+D:\doanmoi\quanlybanhang\quanlybanhang\obj\Debug\quanlybanhang.uc_banhang.resources
+D:\doanmoi\quanlybanhang\quanlybanhang\obj\Debug\quanlybanhang.uc_canhan.resources
+D:\doanmoi\quanlybanhang\quanlybanhang\obj\Debug\quanlybanhang.uc_khachhang.resources
+D:\doanmoi\quanlybanhang\quanlybanhang\obj\Debug\quanlybanhang.uc_nhanvien.resources
+D:\doanmoi\quanlybanhang\quanlybanhang\obj\Debug\quanlybanhang.uc_nhanvien_item.resources
+D:\doanmoi\quanlybanhang\quanlybanhang\obj\Debug\quanlybanhang.uc_sampham.resources
+D:\doanmoi\quanlybanhang\quanlybanhang\obj\Debug\quanlybanhang.uc_sanpham_item.resources
+D:\doanmoi\quanlybanhang\quanlybanhang\obj\Debug\quanlybanhang.Resources.en.resources
+D:\doanmoi\quanlybanhang\quanlybanhang\obj\Debug\quanlybanhang.Resources.vi.resources
+D:\doanmoi\quanlybanhang\quanlybanhang\obj\Debug\quanlybanhang.uc_nhanvien_item.dje.resources
+D:\doanmoi\quanlybanhang\quanlybanhang\obj\Debug\quanlybanhang.csproj.GenerateResource.cache
+D:\doanmoi\quanlybanhang\quanlybanhang\obj\Debug\quanlybanhang.csproj.CoreCompileInputs.cache
+D:\doanmoi\quanlybanhang\quanlybanhang\obj\Debug\quanlyba.AD8A0C66.Up2Date
+D:\doanmoi\quanlybanhang\quanlybanhang\obj\Debug\quanlybanhang.themsanphammoi.resources
+D:\doanmoi\quanlybanhang\quanlybanhang\obj\Debug\quanlybanhang.ucKichThuocAo.resources
+D:\doanmoi\quanlybanhang\quanlybanhang\obj\Debug\quanlybanhang.ucKichThuocQuan.resources
+D:\doanmoi\quanlybanhang\quanlybanhang\bin\Debug\QUẢN LÝ BÁN QUẦN ÁO.exe.config
+D:\doanmoi\quanlybanhang\quanlybanhang\bin\Debug\QUẢN LÝ BÁN QUẦN ÁO.exe.manifest
+D:\doanmoi\quanlybanhang\quanlybanhang\bin\Debug\QUẢN LÝ BÁN QUẦN ÁO.application
+D:\doanmoi\quanlybanhang\quanlybanhang\bin\Debug\QUẢN LÝ BÁN QUẦN ÁO.exe
+D:\doanmoi\quanlybanhang\quanlybanhang\bin\Debug\QUẢN LÝ BÁN QUẦN ÁO.pdb
+D:\doanmoi\quanlybanhang\quanlybanhang\bin\Debug\en\QUẢN LÝ BÁN QUẦN ÁO.resources.dll
+D:\doanmoi\quanlybanhang\quanlybanhang\bin\Debug\vi\QUẢN LÝ BÁN QUẦN ÁO.resources.dll
+D:\doanmoi\quanlybanhang\quanlybanhang\bin\Debug\dje\QUẢN LÝ BÁN QUẦN ÁO.resources.dll
+D:\doanmoi\quanlybanhang\quanlybanhang\obj\Debug\en\QUẢN LÝ BÁN QUẦN ÁO.resources.dll
+D:\doanmoi\quanlybanhang\quanlybanhang\obj\Debug\vi\QUẢN LÝ BÁN QUẦN ÁO.resources.dll
+D:\doanmoi\quanlybanhang\quanlybanhang\obj\Debug\dje\QUẢN LÝ BÁN QUẦN ÁO.resources.dll
+D:\doanmoi\quanlybanhang\quanlybanhang\obj\Debug\QUẢN LÝ BÁN QUẦN ÁO.exe.manifest
+D:\doanmoi\quanlybanhang\quanlybanhang\obj\Debug\QUẢN LÝ BÁN QUẦN ÁO.application
+D:\doanmoi\quanlybanhang\quanlybanhang\obj\Debug\QUẢN LÝ BÁN QUẦN ÁO.exe
+D:\doanmoi\quanlybanhang\quanlybanhang\obj\Debug\QUẢN LÝ BÁN QUẦN ÁO.pdb

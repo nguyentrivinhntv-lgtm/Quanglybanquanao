@@ -1,0 +1,640 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\doanmoi\\quanlybanhang\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|quanlybanhang||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|D:\\doanmoi\\quanlybanhang\\quanlybanhang\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|solutionrelative:quanlybanhang\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|D:\\doanmoi\\quanlybanhang\\quanlybanhang\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|solutionrelative:quanlybanhang\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|D:\\doanmoi\\quanlybanhang\\quanlybanhang\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|solutionrelative:quanlybanhang\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|D:\\doanmoi\\quanlybanhang\\quanlybanhang\\uc_banhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|solutionrelative:quanlybanhang\\uc_banhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|D:\\doanmoi\\quanlybanhang\\quanlybanhang\\uc_banhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|solutionrelative:quanlybanhang\\uc_banhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|D:\\doanmoi\\quanlybanhang\\quanlybanhang\\uc_sampham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|solutionrelative:quanlybanhang\\uc_sampham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|D:\\doanmoi\\quanlybanhang\\quanlybanhang\\uc_nhanvien_item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|solutionrelative:quanlybanhang\\uc_nhanvien_item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|D:\\doanmoi\\quanlybanhang\\quanlybanhang\\uc_nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|solutionrelative:quanlybanhang\\uc_nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|d:\\doanmoi\\quanlybanhang\\quanlybanhang\\uc_khachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|solutionrelative:quanlybanhang\\uc_khachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|D:\\doanmoi\\quanlybanhang\\quanlybanhang\\uc_canhan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|solutionrelative:quanlybanhang\\uc_canhan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|D:\\doanmoi\\quanlybanhang\\quanlybanhang\\uc_canhan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|solutionrelative:quanlybanhang\\uc_canhan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|D:\\doanmoi\\quanlybanhang\\quanlybanhang\\formthemsanphan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|solutionrelative:quanlybanhang\\formthemsanphan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|D:\\doanmoi\\quanlybanhang\\quanlybanhang\\formthemsanphan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|solutionrelative:quanlybanhang\\formthemsanphan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|D:\\doanmoi\\quanlybanhang\\quanlybanhang\\uc_sampham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|solutionrelative:quanlybanhang\\uc_sampham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|d:\\doanmoi\\quanlybanhang\\quanlybanhang\\uc_sampham.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|solutionrelative:quanlybanhang\\uc_sampham.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|D:\\doanmoi\\quanlybanhang\\quanlybanhang\\csdlquanlybanhang.dbml||{B465B5AD-8799-4507-B90A-EE29ACF36AF9}|",
+      "RelativeMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|solutionrelative:quanlybanhang\\csdlquanlybanhang.dbml||{B465B5AD-8799-4507-B90A-EE29ACF36AF9}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|D:\\doanmoi\\quanlybanhang\\quanlybanhang\\formthemnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|solutionrelative:quanlybanhang\\formthemnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|D:\\doanmoi\\quanlybanhang\\quanlybanhang\\formsuanhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|solutionrelative:quanlybanhang\\formsuanhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|D:\\doanmoi\\quanlybanhang\\quanlybanhang\\formmain.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|solutionrelative:quanlybanhang\\formmain.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|D:\\doanmoi\\quanlybanhang\\quanlybanhang\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|solutionrelative:quanlybanhang\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|D:\\doanmoi\\quanlybanhang\\quanlybanhang\\formdoimatkhau.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|solutionrelative:quanlybanhang\\formdoimatkhau.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|D:\\doanmoi\\quanlybanhang\\quanlybanhang\\formthemkhachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|solutionrelative:quanlybanhang\\formthemkhachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|D:\\doanmoi\\quanlybanhang\\quanlybanhang\\formthemkhachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|solutionrelative:quanlybanhang\\formthemkhachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|D:\\doanmoi\\quanlybanhang\\quanlybanhang\\uc_khachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|solutionrelative:quanlybanhang\\uc_khachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|D:\\doanmoi\\quanlybanhang\\quanlybanhang\\uc_banhang.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|solutionrelative:quanlybanhang\\uc_banhang.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|D:\\doanmoi\\quanlybanhang\\quanlybanhang\\formmain.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|solutionrelative:quanlybanhang\\formmain.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|D:\\doanmoi\\quanlybanhang\\quanlybanhang\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|solutionrelative:quanlybanhang\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|D:\\doanmoi\\quanlybanhang\\quanlybanhang\\formthemnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|solutionrelative:quanlybanhang\\formthemnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|D:\\doanmoi\\quanlybanhang\\quanlybanhang\\uc_nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|solutionrelative:quanlybanhang\\uc_nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|D:\\doanmoi\\quanlybanhang\\quanlybanhang\\uc_nhanvien_item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|solutionrelative:quanlybanhang\\uc_nhanvien_item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|D:\\doanmoi\\quanlybanhang\\quanlybanhang\\fromsuasanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|solutionrelative:quanlybanhang\\fromsuasanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|D:\\doanmoi\\quanlybanhang\\quanlybanhang\\fromsuasanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|solutionrelative:quanlybanhang\\fromsuasanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|D:\\doanmoi\\quanlybanhang\\quanlybanhang\\froxemsanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|solutionrelative:quanlybanhang\\froxemsanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|D:\\doanmoi\\quanlybanhang\\quanlybanhang\\froxemsanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|solutionrelative:quanlybanhang\\froxemsanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|D:\\doanmoi\\quanlybanhang\\quanlybanhang\\themsanphammoi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|solutionrelative:quanlybanhang\\themsanphammoi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|D:\\doanmoi\\quanlybanhang\\quanlybanhang\\themsanphammoi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|solutionrelative:quanlybanhang\\themsanphammoi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|D:\\doanmoi\\quanlybanhang\\quanlybanhang\\formsuanhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|solutionrelative:quanlybanhang\\formsuanhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{244C6F83-4E0F-48CA-9D05-1371FE92572F}|quanlybanhang\\quanlybanhang.csproj|d:\\doanmoi\\quanlybanhang\\quanlybanhang\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|cc4014f5-b18d-439c-9352-f99d984cca85"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "quanlybanhang",
+              "DocumentMoniker": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\quanlybanhang.csproj",
+              "RelativeDocumentMoniker": "quanlybanhang\\quanlybanhang.csproj",
+              "ToolTip": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\quanlybanhang.csproj",
+              "RelativeToolTip": "quanlybanhang\\quanlybanhang.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-08-20T09:59:07.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "uc_sampham.Designer.cs",
+              "DocumentMoniker": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\uc_sampham.Designer.cs",
+              "RelativeDocumentMoniker": "quanlybanhang\\uc_sampham.Designer.cs",
+              "ToolTip": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\uc_sampham.Designer.cs",
+              "RelativeToolTip": "quanlybanhang\\uc_sampham.Designer.cs",
+              "ViewState": "AgIAAGkDAAAAAAAAAAAmwH4DAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T19:11:29.001Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "uc_khachhang.cs [Design]",
+              "DocumentMoniker": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\uc_khachhang.cs",
+              "RelativeDocumentMoniker": "quanlybanhang\\uc_khachhang.cs",
+              "ToolTip": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\uc_khachhang.cs [Design]",
+              "RelativeToolTip": "quanlybanhang\\uc_khachhang.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T16:23:44.619Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "FormDoiMatKhau.cs [Design]",
+              "DocumentMoniker": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\FormDoiMatKhau.cs",
+              "RelativeDocumentMoniker": "quanlybanhang\\FormDoiMatKhau.cs",
+              "ToolTip": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\FormDoiMatKhau.cs [Design]",
+              "RelativeToolTip": "quanlybanhang\\FormDoiMatKhau.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T17:05:19.137Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "uc_banhang.Designer.cs",
+              "DocumentMoniker": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\uc_banhang.Designer.cs",
+              "RelativeDocumentMoniker": "quanlybanhang\\uc_banhang.Designer.cs",
+              "ToolTip": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\uc_banhang.Designer.cs",
+              "RelativeToolTip": "quanlybanhang\\uc_banhang.Designer.cs",
+              "ViewState": "AgIAAC0GAAAAAAAAAAAmwEIGAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T16:32:11.47Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "uc_banhang.cs",
+              "DocumentMoniker": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\uc_banhang.cs",
+              "RelativeDocumentMoniker": "quanlybanhang\\uc_banhang.cs",
+              "ToolTip": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\uc_banhang.cs",
+              "RelativeToolTip": "quanlybanhang\\uc_banhang.cs",
+              "ViewState": "AgIAAJwAAAAAAAAAAAAtwDcCAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T16:28:17.225Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "uc_banhang.cs [Design]",
+              "DocumentMoniker": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\uc_banhang.cs",
+              "RelativeDocumentMoniker": "quanlybanhang\\uc_banhang.cs",
+              "ToolTip": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\uc_banhang.cs [Design]",
+              "RelativeToolTip": "quanlybanhang\\uc_banhang.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T16:28:14.953Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "uc_khachhang.cs",
+              "DocumentMoniker": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\uc_khachhang.cs",
+              "RelativeDocumentMoniker": "quanlybanhang\\uc_khachhang.cs",
+              "ToolTip": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\uc_khachhang.cs",
+              "RelativeToolTip": "quanlybanhang\\uc_khachhang.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAYwCYAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T15:51:43.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "FormMain.resx",
+              "DocumentMoniker": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\FormMain.resx",
+              "RelativeDocumentMoniker": "quanlybanhang\\FormMain.resx",
+              "ToolTip": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\FormMain.resx",
+              "RelativeToolTip": "quanlybanhang\\FormMain.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-08-19T15:44:38.87Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "FormMain.Designer.cs",
+              "DocumentMoniker": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\FormMain.Designer.cs",
+              "RelativeDocumentMoniker": "quanlybanhang\\FormMain.Designer.cs",
+              "ToolTip": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\FormMain.Designer.cs",
+              "RelativeToolTip": "quanlybanhang\\FormMain.Designer.cs",
+              "ViewState": "AgIAAKoAAAAAAAAAAAAmwL8AAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T15:44:34.697Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "uc_canhan.cs",
+              "DocumentMoniker": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\uc_canhan.cs",
+              "RelativeDocumentMoniker": "quanlybanhang\\uc_canhan.cs",
+              "ToolTip": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\uc_canhan.cs",
+              "RelativeToolTip": "quanlybanhang\\uc_canhan.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAFIAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T15:43:23.693Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "uc_canhan.cs [Design]",
+              "DocumentMoniker": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\uc_canhan.cs",
+              "RelativeDocumentMoniker": "quanlybanhang\\uc_canhan.cs",
+              "ToolTip": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\uc_canhan.cs [Design]",
+              "RelativeToolTip": "quanlybanhang\\uc_canhan.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T15:43:18.572Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "uc_nhanvien.cs",
+              "DocumentMoniker": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\uc_nhanvien.cs",
+              "RelativeDocumentMoniker": "quanlybanhang\\uc_nhanvien.cs",
+              "ToolTip": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\uc_nhanvien.cs",
+              "RelativeToolTip": "quanlybanhang\\uc_nhanvien.cs",
+              "ViewState": "AgIAABABAAAAAAAAAAAAwNgAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T15:34:02.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "uc_nhanvien_item.cs",
+              "DocumentMoniker": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\uc_nhanvien_item.cs",
+              "RelativeDocumentMoniker": "quanlybanhang\\uc_nhanvien_item.cs",
+              "ToolTip": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\uc_nhanvien_item.cs",
+              "RelativeToolTip": "quanlybanhang\\uc_nhanvien_item.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T15:33:43.857Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "uc_nhanvien_item.cs [Design]",
+              "DocumentMoniker": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\uc_nhanvien_item.cs",
+              "RelativeDocumentMoniker": "quanlybanhang\\uc_nhanvien_item.cs",
+              "ToolTip": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\uc_nhanvien_item.cs [Design]",
+              "RelativeToolTip": "quanlybanhang\\uc_nhanvien_item.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T15:33:32.835Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "uc_nhanvien.cs [Design]",
+              "DocumentMoniker": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\uc_nhanvien.cs",
+              "RelativeDocumentMoniker": "quanlybanhang\\uc_nhanvien.cs",
+              "ToolTip": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\uc_nhanvien.cs [Design]",
+              "RelativeToolTip": "quanlybanhang\\uc_nhanvien.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T15:33:30.021Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "froxemsanpham.cs [Design]",
+              "DocumentMoniker": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\froxemsanpham.cs",
+              "RelativeDocumentMoniker": "quanlybanhang\\froxemsanpham.cs",
+              "ToolTip": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\froxemsanpham.cs [Design]",
+              "RelativeToolTip": "quanlybanhang\\froxemsanpham.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T15:10:08.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "froxemsanpham.cs",
+              "DocumentMoniker": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\froxemsanpham.cs",
+              "RelativeDocumentMoniker": "quanlybanhang\\froxemsanpham.cs",
+              "ToolTip": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\froxemsanpham.cs",
+              "RelativeToolTip": "quanlybanhang\\froxemsanpham.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T15:10:06.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "formthemsanphan.cs",
+              "DocumentMoniker": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\formthemsanphan.cs",
+              "RelativeDocumentMoniker": "quanlybanhang\\formthemsanphan.cs",
+              "ToolTip": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\formthemsanphan.cs",
+              "RelativeToolTip": "quanlybanhang\\formthemsanphan.cs",
+              "ViewState": "AgIAANcDAAAAAAAAAAAUwPsDAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T15:09:35.661Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "formthemsanphan.cs [Design]",
+              "DocumentMoniker": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\formthemsanphan.cs",
+              "RelativeDocumentMoniker": "quanlybanhang\\formthemsanphan.cs",
+              "ToolTip": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\formthemsanphan.cs [Design]",
+              "RelativeToolTip": "quanlybanhang\\formthemsanphan.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T15:09:33.089Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "FormMain.cs [Design]",
+              "DocumentMoniker": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\FormMain.cs",
+              "RelativeDocumentMoniker": "quanlybanhang\\FormMain.cs",
+              "ToolTip": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\FormMain.cs [Design]",
+              "RelativeToolTip": "quanlybanhang\\FormMain.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T15:07:44.125Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "FromSuaSanPham.cs [Design]",
+              "DocumentMoniker": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\FromSuaSanPham.cs",
+              "RelativeDocumentMoniker": "quanlybanhang\\FromSuaSanPham.cs",
+              "ToolTip": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\FromSuaSanPham.cs [Design]",
+              "RelativeToolTip": "quanlybanhang\\FromSuaSanPham.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T15:01:35.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "FromSuaSanPham.cs",
+              "DocumentMoniker": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\FromSuaSanPham.cs",
+              "RelativeDocumentMoniker": "quanlybanhang\\FromSuaSanPham.cs",
+              "ToolTip": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\FromSuaSanPham.cs",
+              "RelativeToolTip": "quanlybanhang\\FromSuaSanPham.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAIAwwFsAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T15:01:33.707Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "FormSuaNhanVien.cs [Design]",
+              "DocumentMoniker": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\FormSuaNhanVien.cs",
+              "RelativeDocumentMoniker": "quanlybanhang\\FormSuaNhanVien.cs",
+              "ToolTip": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\FormSuaNhanVien.cs [Design]",
+              "RelativeToolTip": "quanlybanhang\\FormSuaNhanVien.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T14:58:38.409Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "FormSuaNhanVien.cs",
+              "DocumentMoniker": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\FormSuaNhanVien.cs",
+              "RelativeDocumentMoniker": "quanlybanhang\\FormSuaNhanVien.cs",
+              "ToolTip": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\FormSuaNhanVien.cs",
+              "RelativeToolTip": "quanlybanhang\\FormSuaNhanVien.cs",
+              "ViewState": "AgIAAOkAAAAAAAAAAAAvwAYBAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T14:58:35.941Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "FormThemNhanVien.cs [Design]",
+              "DocumentMoniker": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\FormThemNhanVien.cs",
+              "RelativeDocumentMoniker": "quanlybanhang\\FormThemNhanVien.cs",
+              "ToolTip": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\FormThemNhanVien.cs [Design]",
+              "RelativeToolTip": "quanlybanhang\\FormThemNhanVien.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T14:56:08.393Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "FormThemNhanVien.cs",
+              "DocumentMoniker": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\FormThemNhanVien.cs",
+              "RelativeDocumentMoniker": "quanlybanhang\\FormThemNhanVien.cs",
+              "ToolTip": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\FormThemNhanVien.cs",
+              "RelativeToolTip": "quanlybanhang\\FormThemNhanVien.cs",
+              "ViewState": "AgIAAIsAAAAAAAAAAAAIwJsAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T14:55:43.752Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "themsanphammoi.cs [Design]",
+              "DocumentMoniker": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\themsanphammoi.cs",
+              "RelativeDocumentMoniker": "quanlybanhang\\themsanphammoi.cs",
+              "ToolTip": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\themsanphammoi.cs [Design]",
+              "RelativeToolTip": "quanlybanhang\\themsanphammoi.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T14:55:34.065Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "themsanphammoi.cs",
+              "DocumentMoniker": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\themsanphammoi.cs",
+              "RelativeDocumentMoniker": "quanlybanhang\\themsanphammoi.cs",
+              "ToolTip": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\themsanphammoi.cs",
+              "RelativeToolTip": "quanlybanhang\\themsanphammoi.cs",
+              "ViewState": "AgIAAK0AAAAAAAAAAAAqwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T14:55:23.022Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "uc_sampham.cs",
+              "DocumentMoniker": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\uc_sampham.cs",
+              "RelativeDocumentMoniker": "quanlybanhang\\uc_sampham.cs",
+              "ToolTip": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\uc_sampham.cs",
+              "RelativeToolTip": "quanlybanhang\\uc_sampham.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAnwEkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T14:55:11.565Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "uc_sampham.cs [Design]",
+              "DocumentMoniker": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\uc_sampham.cs",
+              "RelativeDocumentMoniker": "quanlybanhang\\uc_sampham.cs",
+              "ToolTip": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\uc_sampham.cs [Design]",
+              "RelativeToolTip": "quanlybanhang\\uc_sampham.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T14:55:09.728Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "FormThemKhachHang.cs [Design]",
+              "DocumentMoniker": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\FormThemKhachHang.cs",
+              "RelativeDocumentMoniker": "quanlybanhang\\FormThemKhachHang.cs",
+              "ToolTip": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\FormThemKhachHang.cs [Design]",
+              "RelativeToolTip": "quanlybanhang\\FormThemKhachHang.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T14:53:33.424Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "FormThemKhachHang.cs",
+              "DocumentMoniker": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\FormThemKhachHang.cs",
+              "RelativeDocumentMoniker": "quanlybanhang\\FormThemKhachHang.cs",
+              "ToolTip": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\FormThemKhachHang.cs",
+              "RelativeToolTip": "quanlybanhang\\FormThemKhachHang.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAewH8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T14:53:24.602Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\Form1.cs",
+              "RelativeDocumentMoniker": "quanlybanhang\\Form1.cs",
+              "ToolTip": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\Form1.cs",
+              "RelativeToolTip": "quanlybanhang\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T14:49:35.008Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\Form1.cs",
+              "RelativeDocumentMoniker": "quanlybanhang\\Form1.cs",
+              "ToolTip": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\Form1.cs [Design]",
+              "RelativeToolTip": "quanlybanhang\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T14:49:28.031Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "App.config",
+              "DocumentMoniker": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\App.config",
+              "RelativeDocumentMoniker": "quanlybanhang\\App.config",
+              "ToolTip": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\App.config",
+              "RelativeToolTip": "quanlybanhang\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-08-19T14:49:01.593Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "csdlquanlybanhang.dbml",
+              "DocumentMoniker": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\csdlquanlybanhang.dbml",
+              "RelativeDocumentMoniker": "quanlybanhang\\csdlquanlybanhang.dbml",
+              "ToolTip": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\csdlquanlybanhang.dbml",
+              "RelativeToolTip": "quanlybanhang\\csdlquanlybanhang.dbml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001722|",
+              "WhenOpened": "2025-08-19T14:48:03.428Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "FormMain.cs",
+              "DocumentMoniker": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\FormMain.cs",
+              "RelativeDocumentMoniker": "quanlybanhang\\FormMain.cs",
+              "ToolTip": "D:\\doanmoi\\quanlybanhang\\quanlybanhang\\FormMain.cs",
+              "RelativeToolTip": "quanlybanhang\\FormMain.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAcwFUAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T09:21:28.003Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

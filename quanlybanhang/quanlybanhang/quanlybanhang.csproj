@@ -1,0 +1,463 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{244C6F83-4E0F-48CA-9D05-1371FE92572F}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>quanlybanhang</RootNamespace>
+    <AssemblyName>QUẢN LÝ BÁN QUẦN ÁO</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>false</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <PublishUrl>D:\qlbanhang\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>16</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <PublishWizardCompleted>true</PublishWizardCompleted>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestCertificateThumbprint>FD9A5CD5A7BD806D4C98D1E2B6BBDD61553BAFAE</ManifestCertificateThumbprint>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestKeyFile>quanlybanhang_TemporaryKey.pfx</ManifestKeyFile>
+  </PropertyGroup>
+  <PropertyGroup>
+    <GenerateManifests>true</GenerateManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignManifests>true</SignManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>logo_galaxyshop.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="BouncyCastle.Cryptography, Version=2.0.0.0, Culture=neutral, PublicKeyToken=072edcf4a5328938, processorArchitecture=MSIL">
+      <HintPath>..\packages\BouncyCastle.Cryptography.2.4.0\lib\net461\BouncyCastle.Cryptography.dll</HintPath>
+    </Reference>
+    <Reference Include="ClosedXML, Version=0.105.0.0, Culture=neutral, PublicKeyToken=fd1eb21b62ae805b, processorArchitecture=MSIL">
+      <HintPath>..\packages\ClosedXML.0.105.0\lib\netstandard2.0\ClosedXML.dll</HintPath>
+    </Reference>
+    <Reference Include="ClosedXML.Parser, Version=1.0.0.0, Culture=neutral, PublicKeyToken=1d5f7376574c51ec, processorArchitecture=MSIL">
+      <HintPath>..\packages\ClosedXML.Parser.2.0.0\lib\netstandard2.0\ClosedXML.Parser.dll</HintPath>
+    </Reference>
+    <Reference Include="DocumentFormat.OpenXml, Version=3.1.1.0, Culture=neutral, PublicKeyToken=8fb06cb64d019a17, processorArchitecture=MSIL">
+      <HintPath>..\packages\DocumentFormat.OpenXml.3.1.1\lib\net46\DocumentFormat.OpenXml.dll</HintPath>
+    </Reference>
+    <Reference Include="DocumentFormat.OpenXml.Framework, Version=3.1.1.0, Culture=neutral, PublicKeyToken=8fb06cb64d019a17, processorArchitecture=MSIL">
+      <HintPath>..\packages\DocumentFormat.OpenXml.Framework.3.1.1\lib\net46\DocumentFormat.OpenXml.Framework.dll</HintPath>
+    </Reference>
+    <Reference Include="ExcelNumberFormat, Version=1.1.0.0, Culture=neutral, PublicKeyToken=23c6f5d73be07eca, processorArchitecture=MSIL">
+      <HintPath>..\packages\ExcelNumberFormat.1.1.0\lib\net20\ExcelNumberFormat.dll</HintPath>
+    </Reference>
+    <Reference Include="itextsharp, Version=5.5.13.4, Culture=neutral, PublicKeyToken=8354ae6d2174ddca, processorArchitecture=MSIL">
+      <HintPath>..\packages\iTextSharp.5.5.13.4\lib\net461\itextsharp.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Bcl.HashCode, Version=1.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Bcl.HashCode.1.1.1\lib\net461\Microsoft.Bcl.HashCode.dll</HintPath>
+    </Reference>
+    <Reference Include="RBush, Version=4.0.0.0, Culture=neutral, PublicKeyToken=c77e27b81f4d0187, processorArchitecture=MSIL">
+      <HintPath>..\packages\RBush.Signed.4.0.0\lib\net47\RBush.dll</HintPath>
+    </Reference>
+    <Reference Include="SixLabors.Fonts, Version=1.0.0.0, Culture=neutral, PublicKeyToken=d998eea7b14cab13, processorArchitecture=MSIL">
+      <HintPath>..\packages\SixLabors.Fonts.1.0.0\lib\netstandard2.0\SixLabors.Fonts.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Buffers, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Buffers.4.5.1\lib\net461\System.Buffers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.Linq" />
+    <Reference Include="System.Memory, Version=4.0.1.2, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Memory.4.5.5\lib\net461\System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Numerics.Vectors, Version=4.1.4.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Numerics.Vectors.4.5.0\lib\net46\System.Numerics.Vectors.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=4.0.6.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Runtime.CompilerServices.Unsafe.4.7.0\lib\netstandard2.0\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="WindowsBase" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="csdlquanlybanhang.designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>csdlquanlybanhang.dbml</DependentUpon>
+    </Compile>
+    <Compile Include="Danhsachcho.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Danhsachcho.Designer.cs">
+      <DependentUpon>Danhsachcho.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormDoiMatKhau.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormDoiMatKhau.Designer.cs">
+      <DependentUpon>FormDoiMatKhau.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormMain.Designer.cs">
+      <DependentUpon>FormMain.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormSuaNhanVien.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormSuaNhanVien.Designer.cs">
+      <DependentUpon>FormSuaNhanVien.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormThemKhachHang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormThemKhachHang.Designer.cs">
+      <DependentUpon>FormThemKhachHang.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormThemNhanVien.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormThemNhanVien.Designer.cs">
+      <DependentUpon>FormThemNhanVien.cs</DependentUpon>
+    </Compile>
+    <Compile Include="formthemsanphan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="formthemsanphan.Designer.cs">
+      <DependentUpon>formthemsanphan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formxacnhanhuyhd.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formxacnhanhuyhd.Designer.cs">
+      <DependentUpon>Formxacnhanhuyhd.cs</DependentUpon>
+    </Compile>
+    <Compile Include="fromnhacc.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="fromnhacc.Designer.cs">
+      <DependentUpon>fromnhacc.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FromSuaSanPham.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FromSuaSanPham.Designer.cs">
+      <DependentUpon>FromSuaSanPham.cs</DependentUpon>
+    </Compile>
+    <Compile Include="froxemsanpham.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="froxemsanpham.Designer.cs">
+      <DependentUpon>froxemsanpham.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Resources.en.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.en.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Resources.vi.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.vi.resx</DependentUpon>
+    </Compile>
+    <Compile Include="thanhtoan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="thanhtoan.Designer.cs">
+      <DependentUpon>thanhtoan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="themsanphammoi.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="themsanphammoi.Designer.cs">
+      <DependentUpon>themsanphammoi.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucKichThuocAo.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucKichThuocAo.Designer.cs">
+      <DependentUpon>ucKichThuocAo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="uckichthuocaosua.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="uckichthuocaosua.Designer.cs">
+      <DependentUpon>uckichthuocaosua.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucKichThuocQuan.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucKichThuocQuan.Designer.cs">
+      <DependentUpon>ucKichThuocQuan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="uckichthuocquansua.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="uckichthuocquansua.Designer.cs">
+      <DependentUpon>uckichthuocquansua.cs</DependentUpon>
+    </Compile>
+    <Compile Include="uc_banhang.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="uc_banhang.Designer.cs">
+      <DependentUpon>uc_banhang.cs</DependentUpon>
+    </Compile>
+    <Compile Include="uc_canhan.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="uc_canhan.Designer.cs">
+      <DependentUpon>uc_canhan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="uc_khachhang.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="uc_khachhang.Designer.cs">
+      <DependentUpon>uc_khachhang.cs</DependentUpon>
+    </Compile>
+    <Compile Include="uc_nhanvien.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="uc_nhanvien.Designer.cs">
+      <DependentUpon>uc_nhanvien.cs</DependentUpon>
+    </Compile>
+    <Compile Include="uc_nhanvien_item.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="uc_nhanvien_item.Designer.cs">
+      <DependentUpon>uc_nhanvien_item.cs</DependentUpon>
+    </Compile>
+    <Compile Include="uc_sampham.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="uc_sampham.Designer.cs">
+      <DependentUpon>uc_sampham.cs</DependentUpon>
+    </Compile>
+    <Compile Include="uc_sanpham_item.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="uc_sanpham_item.Designer.cs">
+      <DependentUpon>uc_sanpham_item.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Danhsachcho.resx">
+      <DependentUpon>Danhsachcho.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormDoiMatKhau.resx">
+      <DependentUpon>FormDoiMatKhau.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormMain.resx">
+      <DependentUpon>FormMain.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormSuaNhanVien.resx">
+      <DependentUpon>FormSuaNhanVien.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormThemKhachHang.resx">
+      <DependentUpon>FormThemKhachHang.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormThemNhanVien.resx">
+      <DependentUpon>FormThemNhanVien.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="formthemsanphan.resx">
+      <DependentUpon>formthemsanphan.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formxacnhanhuyhd.resx">
+      <DependentUpon>Formxacnhanhuyhd.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="fromnhacc.resx">
+      <DependentUpon>fromnhacc.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FromSuaSanPham.resx">
+      <DependentUpon>FromSuaSanPham.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="froxemsanpham.resx">
+      <DependentUpon>froxemsanpham.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="Resources.en.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.en.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Resources.vi.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.vi.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="thanhtoan.resx">
+      <DependentUpon>thanhtoan.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="themsanphammoi.resx">
+      <DependentUpon>themsanphammoi.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucKichThuocAo.resx">
+      <DependentUpon>ucKichThuocAo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="uckichthuocaosua.resx">
+      <DependentUpon>uckichthuocaosua.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucKichThuocQuan.resx">
+      <DependentUpon>ucKichThuocQuan.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="uckichthuocquansua.resx">
+      <DependentUpon>uckichthuocquansua.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="uc_banhang.resx">
+      <DependentUpon>uc_banhang.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="uc_canhan.resx">
+      <DependentUpon>uc_canhan.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="uc_khachhang.resx">
+      <DependentUpon>uc_khachhang.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="uc_nhanvien.resx">
+      <DependentUpon>uc_nhanvien.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="uc_nhanvien_item.dje.resx">
+      <DependentUpon>uc_nhanvien_item.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="uc_nhanvien_item.resx">
+      <DependentUpon>uc_nhanvien_item.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="uc_sampham.resx">
+      <DependentUpon>uc_sampham.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="uc_sanpham_item.resx">
+      <DependentUpon>uc_sanpham_item.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="csdlquanlybanhang.dbml">
+      <Generator>MSLinqToSQLGenerator</Generator>
+      <LastGenOutput>csdlquanlybanhang.designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="csdlquanlybanhang.dbml.layout">
+      <DependentUpon>csdlquanlybanhang.dbml</DependentUpon>
+    </None>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{3259AA49-8AA1-44D3-9025-A0B520596A8C}" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="quanlybanhang_TemporaryKey.pfx" />
+    <None Include="Resources\Picture1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Samsung-Embleme.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\R %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\png-clipart-computer-icons-padlock-web-typography-schloss-desktop-wallpaper-share-icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\OIP %282%29.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pngtree-vector-eye-icon-png-image_4184857.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\png-clipart-computer-icons-hide-logo-black.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\AJ_Padlock_Silhouette.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\6d6b34b7-2052-4bbc-afad-29646643e7ae.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.7.2">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.7.2 %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <Content Include="logo_galaxyshop.ico" />
+    <None Include="Resources\06355536-1abb-42ba-8e4d-11b530f5459d.png" />
+    <None Include="Resources\c3a39c24-bf88-4f46-b8ed-3a8474453956.png" />
+    <None Include="Resources\9c562402-27d2-4f16-8a8b-881ed138edbe1.png" />
+    <None Include="Resources\9c562402-27d2-4f16-8a8b-881ed138edbe.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

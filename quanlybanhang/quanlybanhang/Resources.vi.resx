@@ -1,0 +1,591 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="btnnut" xml:space="preserve">
+    <value>Nút chọn màu mới</value>
+  </data>
+  <data name="btnthanhtoanlai" xml:space="preserve">
+    <value>Thanh toán lại</value>
+  </data>
+  <data name="btnxoa" xml:space="preserve">
+    <value>Xóa</value>
+  </data>
+  <data name="btnxoatatca" xml:space="preserve">
+    <value>Xóa tất cả</value>
+  </data>
+  <data name="btn_dangnhap" xml:space="preserve">
+    <value>Đăng nhập</value>
+  </data>
+  <data name="btn_thoat" xml:space="preserve">
+    <value>Thoát</value>
+  </data>
+  <data name="lb_tendn" xml:space="preserve">
+    <value>Tên đăng nhập</value>
+  </data>
+  <data name="lb_chothanhtoan" xml:space="preserve">
+    <value>Chờ thanh toán</value>
+  </data>
+  <data name="lb_doimk" xml:space="preserve">
+    <value>Đổi mật khẩu</value>
+  </data>
+  <data name="lb_timkiem" xml:space="preserve">
+    <value>Tìm kiếm</value>
+  </data>
+  <data name="lb_xoa" xml:space="preserve">
+    <value>Xóa</value>
+  </data>
+  <data name="lb_mkcu" xml:space="preserve">
+    <value>Mật khẩu cũ</value>
+  </data>
+  <data name="lb_mkmoi" xml:space="preserve">
+    <value>Mật khẩu mới</value>
+  </data>
+  <data name="lb_nhaplai" xml:space="preserve">
+    <value>Nhập lại</value>
+  </data>
+  <data name="btndong" xml:space="preserve">
+    <value>Đóng</value>
+  </data>
+  <data name="btnDoiMatKhau" xml:space="preserve">
+    <value>Lưu mật khẩu đã đổi</value>
+  </data>
+  <data name="lb_tennv" xml:space="preserve">
+    <value>Tên nhân viên</value>
+  </data>
+  <data name="lb_manv" xml:space="preserve">
+    <value>Mã nhân viên</value>
+  </data>
+  <data name="lblTaiKhoan" xml:space="preserve">
+    <value>Tài khoản</value>
+  </data>
+  <data name="btn_nhanvien" xml:space="preserve">
+    <value>Nhân viên</value>
+  </data>
+  <data name="btn_banhang" xml:space="preserve">
+    <value>Bán hàng</value>
+  </data>
+  <data name="btn_khachhang" xml:space="preserve">
+    <value>Khách hàng</value>
+  </data>
+  <data name="btn_sanpham" xml:space="preserve">
+    <value>Sản phẩm</value>
+  </data>
+  <data name="btn_canhan" xml:space="preserve">
+    <value>Cá nhân</value>
+  </data>
+  <data name="btnLuu" xml:space="preserve">
+    <value>Lưu</value>
+  </data>
+  <data name="btnChonanh" xml:space="preserve">
+    <value>Chọn ảnh</value>
+  </data>
+  <data name="lb_ho" xml:space="preserve">
+    <value>Họ</value>
+  </data>
+  <data name="lb_ten" xml:space="preserve">
+    <value>Tên</value>
+  </data>
+  <data name="lb_ngaysinh" xml:space="preserve">
+    <value>Ngày sinh</value>
+  </data>
+  <data name="lb_gioitinh" xml:space="preserve">
+    <value>Giới tính</value>
+  </data>
+  <data name="lb_sdt" xml:space="preserve">
+    <value>Số điện thoại</value>
+  </data>
+  <data name="lb_cccd" xml:space="preserve">
+    <value>Căn cước công dân</value>
+  </data>
+  <data name="lb_chucvu" xml:space="preserve">
+    <value>Chức vụ</value>
+  </data>
+  <data name="lb_tenanh" xml:space="preserve">
+    <value>Tên ảnh</value>
+  </data>
+  <data name="lb_luong" xml:space="preserve">
+    <value>Lương</value>
+  </data>
+  <data name="lb_themkh" xml:space="preserve">
+    <value>Thêm khách hàng</value>
+  </data>
+  <data name="lb_hoten" xml:space="preserve">
+    <value>Họ và tên</value>
+  </data>
+  <data name="lb_diachi" xml:space="preserve">
+    <value>Địa chỉ</value>
+  </data>
+  <data name="lb_phantramgiam" xml:space="preserve">
+    <value>Phần trăm giảm</value>
+  </data>
+  <data name="lb_ngayBD" xml:space="preserve">
+    <value>Ngày bắt đầu</value>
+  </data>
+  <data name="lb_ngayKT" xml:space="preserve">
+    <value>Ngày kết thúc</value>
+  </data>
+  <data name="btnHuy" xml:space="preserve">
+    <value>Hủy</value>
+  </data>
+  <data name="btnThem" xml:space="preserve">
+    <value>Thêm</value>
+  </data>
+  <data name="lbchonquyen" xml:space="preserve">
+    <value>Chọn quyền tài khoản</value>
+  </data>
+  <data name="lb_phieunhap" xml:space="preserve">
+    <value>Phiếu nhập</value>
+  </data>
+  <data name="btntaophieu" xml:space="preserve">
+    <value>Tạo phiếu</value>
+  </data>
+  <data name="btnxacnhan" xml:space="preserve">
+    <value>Xác nhận</value>
+  </data>
+  <data name="btnhuyphieu" xml:space="preserve">
+    <value>Hủy phiếu</value>
+  </data>
+  <data name="btninphieu" xml:space="preserve">
+    <value>In phiếu</value>
+  </data>
+  <data name="lblTrangThai" xml:space="preserve">
+    <value>Trạng thái</value>
+  </data>
+  <data name="lb_ghichu" xml:space="preserve">
+    <value>Ghi chú</value>
+  </data>
+  <data name="lb_xacnhanhuy" xml:space="preserve">
+    <value>Xác nhận hủy</value>
+  </data>
+  <data name="lb_matkhau" xml:space="preserve">
+    <value>Mật khẩu</value>
+  </data>
+  <data name="lbmancc" xml:space="preserve">
+    <value>Mã nhà cung cấp</value>
+  </data>
+  <data name="lb_tenncc" xml:space="preserve">
+    <value>Tên nhà cung cấp</value>
+  </data>
+  <data name="lb_tensp" xml:space="preserve">
+    <value>Tên sản phẩm</value>
+  </data>
+  <data name="lb_vat" xml:space="preserve">
+    <value>Thuế giá trị gia tăng</value>
+  </data>
+  <data name="lb_dvtinh" xml:space="preserve">
+    <value>Đơn vị tính</value>
+  </data>
+  <data name="lb_giaban" xml:space="preserve">
+    <value>Giá bán</value>
+  </data>
+  <data name="lb_loaihang" xml:space="preserve">
+    <value>Loại hàng</value>
+  </data>
+  <data name="lb_gianhap" xml:space="preserve">
+    <value>Giá nhập</value>
+  </data>
+  <data name="lb_nhacc" xml:space="preserve">
+    <value>Nhà cung cấp</value>
+  </data>
+  <data name="btnthanhoanhd" xml:space="preserve">
+    <value>Thanh toán hóa đơn</value>
+  </data>
+  <data name="btninhoadon" xml:space="preserve">
+    <value>In hóa đơn</value>
+  </data>
+  <data name="lb_tenkh" xml:space="preserve">
+    <value>Tên khách hàng</value>
+  </data>
+  <data name="lb_makhach" xml:space="preserve">
+    <value>Mã khách hàng</value>
+  </data>
+  <data name="lb_tongtien" xml:space="preserve">
+    <value>Tổng tiền</value>
+  </data>
+  <data name="lb_tienduocgiam" xml:space="preserve">
+    <value>Tiền giảm</value>
+  </data>
+  <data name="lb_tienkhachdua" xml:space="preserve">
+    <value>Tiền khách đưa</value>
+  </data>
+  <data name="lb_tienconthua" xml:space="preserve">
+    <value>Tiền thừa</value>
+  </data>
+  <data name="lb_trangbanhang" xml:space="preserve">
+    <value>Trang bán hàng</value>
+  </data>
+  <data name="lb_thongtinkhach" xml:space="preserve">
+    <value>Thông tin khách hàng</value>
+  </data>
+  <data name="lb_sp" xml:space="preserve">
+    <value>Sản phẩm</value>
+  </data>
+  <data name="btnThemKH" xml:space="preserve">
+    <value>Thêm khách hàng</value>
+  </data>
+  <data name="btntaohoadon" xml:space="preserve">
+    <value>Tạo hóa đơn</value>
+  </data>
+  <data name="lb_mahoadon" xml:space="preserve">
+    <value>Mã hóa đơn</value>
+  </data>
+  <data name="lb_thongtinhd" xml:space="preserve">
+    <value>Thông tin hóa đơn</value>
+  </data>
+  <data name="lb_kichthuoc" xml:space="preserve">
+    <value>Kích thước</value>
+  </data>
+  <data name="lb_soluong" xml:space="preserve">
+    <value>Số lượng</value>
+  </data>
+  <data name="lb_chitietsp" xml:space="preserve">
+    <value>Chi tiết sản phẩm</value>
+  </data>
+  <data name="tcl_laphoadon" xml:space="preserve">
+    <value>Lập hóa đơn</value>
+  </data>
+  <data name="lb_thongtindh" xml:space="preserve">
+    <value>Thông tin đơn hàng</value>
+  </data>
+  <data name="lb_sapxep" xml:space="preserve">
+    <value>Sắp xếp theo</value>
+  </data>
+  <data name="lb_madon" xml:space="preserve">
+    <value>Mã đơn hàng</value>
+  </data>
+  <data name="lb_chitietdh" xml:space="preserve">
+    <value>Chi tiết đơn hàng</value>
+  </data>
+  <data name="lb_tim" xml:space="preserve">
+    <value>Tìm kiếm</value>
+  </data>
+  <data name="btnxoahoadon" xml:space="preserve">
+    <value>Xóa hóa đơn</value>
+  </data>
+  <data name="btn_load" xml:space="preserve">
+    <value>Tải lại</value>
+  </data>
+  <data name="lb_ngaylap" xml:space="preserve">
+    <value>Ngày lập hóa đơn</value>
+  </data>
+  <data name="lb_so" xml:space="preserve">
+    <value>Số điện thoại</value>
+  </data>
+  <data name="lb_ma" xml:space="preserve">
+    <value>Mã khách hàng</value>
+  </data>
+  <data name="lb_thongke" xml:space="preserve">
+    <value>Thống kê theo</value>
+  </data>
+  <data name="btnxuatthongke" xml:space="preserve">
+    <value>Xuất thống kê</value>
+  </data>
+  <data name="lb_thang" xml:space="preserve">
+    <value>Tháng</value>
+  </data>
+  <data name="lb_quy" xml:space="preserve">
+    <value>Quý</value>
+  </data>
+  <data name="lb_nam" xml:space="preserve">
+    <value>Năm</value>
+  </data>
+  <data name="btnThongKe" xml:space="preserve">
+    <value>Thống kê</value>
+  </data>
+  <data name="lbTongHD" xml:space="preserve">
+    <value>Tổng hóa đơn</value>
+  </data>
+  <data name="lbTongTienHoaDon" xml:space="preserve">
+    <value>Tổng tiền hóa đơn</value>
+  </data>
+  <data name="lbTongVAT" xml:space="preserve">
+    <value>Tổng thuế</value>
+  </data>
+  <data name="lbLoiNhuan" xml:space="preserve">
+    <value>Lợi nhuận</value>
+  </data>
+  <data name="chartThongKe" xml:space="preserve">
+    <value>Thống kê</value>
+  </data>
+  <data name="lb_trangcanhan" xml:space="preserve">
+    <value>Trang cá nhân</value>
+  </data>
+  <data name="btnxemthongtincanhan" xml:space="preserve">
+    <value>Xem thông tin cá nhân</value>
+  </data>
+  <data name="btncaidat" xml:space="preserve">
+    <value>Cài đặt</value>
+  </data>
+  <data name="lblTuNgay" xml:space="preserve">
+    <value>Từ ngày</value>
+  </data>
+  <data name="lblDenNgay" xml:space="preserve">
+    <value>Đến ngày</value>
+  </data>
+  <data name="chartThongKeTongTien" xml:space="preserve">
+    <value>Thống kê tổng tiền</value>
+  </data>
+  <data name="chartThongKeSoHoaDon" xml:space="preserve">
+    <value>Thống kê số hóa đơn</value>
+  </data>
+  <data name="chartThongKeSoLuongSP" xml:space="preserve">
+    <value>Thống kê số lượng sản phẩm</value>
+  </data>
+  <data name="lb_NgayTao" xml:space="preserve">
+    <value>Ngày tạo</value>
+  </data>
+  <data name="lb_trangthai" xml:space="preserve">
+    <value>Trạng thái</value>
+  </data>
+  <data name="btnSua" xml:space="preserve">
+    <value>Sửa</value>
+  </data>
+  <data name="btnclear" xml:space="preserve">
+    <value>Dọn dẹp</value>
+  </data>
+  <data name="btnThemNhanVien" xml:space="preserve">
+    <value>Thêm nhân viên</value>
+  </data>
+  <data name="btnLoc" xml:space="preserve">
+    <value>Lọc</value>
+  </data>
+  <data name="lb_trangnhanvien" xml:space="preserve">
+    <value>Trang nhân viên</value>
+  </data>
+  <data name="btnxuat" xml:space="preserve">
+    <value>Xuất</value>
+  </data>
+  <data name="chartSoHoaDon" xml:space="preserve">
+    <value>Số hóa đơn</value>
+  </data>
+  <data name="chartTongTien" xml:space="preserve">
+    <value>Tổng tiền</value>
+  </data>
+  <data name="btnResetPassword" xml:space="preserve">
+    <value>Đặt lại mật khẩu</value>
+  </data>
+  <data name="lblNgaySinh" xml:space="preserve">
+    <value>Ngày sinh</value>
+  </data>
+  <data name="lblGioiTinh" xml:space="preserve">
+    <value>Giới tính</value>
+  </data>
+  <data name="lblCCCD" xml:space="preserve">
+    <value>Căn cước công dân</value>
+  </data>
+  <data name="lblSDT" xml:space="preserve">
+    <value>Số điện thoại</value>
+  </data>
+  <data name="lblMaNhanVien" xml:space="preserve">
+    <value>Mã nhân viên</value>
+  </data>
+  <data name="lblHoTenNhanVien" xml:space="preserve">
+    <value>Họ và tên nhân viên</value>
+  </data>
+  <data name="lblChucVu" xml:space="preserve">
+    <value>Chức vụ</value>
+  </data>
+  <data name="btnload" xml:space="preserve">
+    <value>Tải lại</value>
+  </data>
+  <data name="btnthemnhacc" xml:space="preserve">
+    <value>Thêm nhà cung cấp</value>
+  </data>
+  <data name="lb_trangsp" xml:space="preserve">
+    <value>Trang sản phẩm</value>
+  </data>
+  <data name="lb_ngay" xml:space="preserve">
+    <value>Ngày</value>
+  </data>
+  <data name="lblTienNhap" xml:space="preserve">
+    <value>Tổng tiền</value>
+  </data>
+  <data name="lblTongNhap" xml:space="preserve">
+    <value>Tổng nhập</value>
+  </data>
+  <data name="btnThongKeSanPham" xml:space="preserve">
+    <value>Thống kê sản phẩm</value>
+  </data>
+  <data name="btnxuatexecl" xml:space="preserve">
+    <value>Xuất exel</value>
+  </data>
+  <data name="lb_thongtinphieu" xml:space="preserve">
+    <value>Thông tin phiếu</value>
+  </data>
+  <data name="lb_maphieu" xml:space="preserve">
+    <value>Mã phiếu</value>
+  </data>
+  <data name="lb_mancc" xml:space="preserve">
+    <value>Mã nhà cung cấp</value>
+  </data>
+  <data name="lb_chitietphieu" xml:space="preserve">
+    <value>Chi tiết phiếu</value>
+  </data>
+  <data name="lblTenSP" xml:space="preserve">
+    <value>Tên sản phẩm</value>
+  </data>
+  <data name="lblGiaBan" xml:space="preserve">
+    <value>Giá bán</value>
+  </data>
+  <data name="btnXemChiTiet" xml:space="preserve">
+    <value>Xem</value>
+  </data>
+  <data name="btnSuaSanPham" xml:space="preserve">
+    <value>Sửa</value>
+  </data>
+  <data name="btnXoaSanPham" xml:space="preserve">
+    <value>Xóa</value>
+  </data>
+  <data name="lb_mssnv" xml:space="preserve">
+    <value>Msnv</value>
+  </data>
+  <data name="msg_chuaThanhToan" xml:space="preserve">
+    <value>Bạn không thể thoát khi đơn hàng chưa được thanh toán!</value>
+  </data>
+  <data name="title_khongTheThoat" xml:space="preserve">
+    <value>title_khongTheThoat</value>
+  </data>
+  <data name="lb_dangnhap" xml:space="preserve">
+    <value>Đăng nhập</value>
+  </data>
+  <data name="lb_quyen" xml:space="preserve">
+    <value> Quyền</value>
+  </data>
+  <data name="lbtongsotien" xml:space="preserve">
+    <value>Tổng tiền</value>
+  </data>
+  <data name="lbchitiet" xml:space="preserve">
+    <value>Chi tiết sản phẩm</value>
+  </data>
+  <data name="btn_HuyHD" xml:space="preserve">
+    <value>Hủy</value>
+  </data>
+  <data name="btnHuy1" xml:space="preserve">
+    <value>Hủy</value>
+  </data>
+  <data name="btndanhsachcho" xml:space="preserve">
+    <value>Danh sách chờ</value>
+  </data>
+  <data name=" btninhoadon" xml:space="preserve">
+    <value>xuất hóa đơn</value>
+  </data>
+  <data name="btnThanhToan" xml:space="preserve">
+    <value>thanh toán</value>
+  </data>
+</root>
